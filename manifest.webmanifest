@@ -1,6 +1,8 @@
 {
   "name": "برنامج الواثق للتواريخ",
   "short_name": "الواثق",
+  "description": "برنامج لمتابعة تواريخ انتهاء الصلاحية للمواد الغذائية والحلويات والبلاستيك والمنظفات، مع تنبيهات قرب الانتهاء وتصدير التقارير إلى Excel.",
+  "id": "./",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./index.html",
@@ -9,6 +11,7 @@
   "orientation": "portrait",
   "background_color": "#eef6fc",
   "theme_color": "#1f3a5f",
+  "categories": ["business", "productivity"],
   "icons": [
     {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
     {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
